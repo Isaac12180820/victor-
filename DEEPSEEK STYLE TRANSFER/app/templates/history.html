@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>歷史記錄 · 文風映刻</title>
+  <link rel="stylesheet" href="{{ url_for('static', path='/style.css') }}?v=9">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/"><span class="brand-mark">文</span><span id="brand-label">文風映刻</span></a><nav><a id="back-link" href="/">返回工作台</a></nav></header>
+  <main class="shell history-shell">
+    <section class="history-title"><div><p class="eyebrow">LOCAL HISTORY</p><h1 id="history-heading">歷史記錄</h1><p id="history-intro">成功任務會儲存在這台裝置上，並於 30 天後自動清理。</p></div><button id="delete-all" class="danger-button" type="button">清空全部</button></section>
+    <div class="history-tabs" role="tablist" aria-label="記錄類型"><button id="rewrite-history-tab" class="active" type="button" role="tab" aria-selected="true">文章紀錄</button><button id="style-history-tab" type="button" role="tab" aria-selected="false">風格分析</button></div>
+    <p id="history-status" class="status" role="status" aria-live="polite"></p>
+    <section id="history-list" class="history-list"></section>
+    <section id="history-detail" class="result" hidden><div class="result-header"><h2 id="detail-heading">記錄詳情</h2><button id="close-detail" class="quiet-button">關閉</button></div><div id="detail-content"></div></section>
+  </main>
+  <script src="{{ url_for('static', path='/history.js') }}?v=10" defer></script>
+</body>
+</html>
